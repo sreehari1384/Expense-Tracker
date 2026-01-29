@@ -1,0 +1,157 @@
+.header {
+    margin-bottom: var(--spacing-lg);
+}
+
+.title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.section {
+    margin-bottom: var(--spacing-xl);
+}
+
+.sectionTitle {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    margin-bottom: var(--spacing-sm);
+    padding-left: var(--spacing-xs);
+}
+
+.card {
+    background: var(--bg-card);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-md);
+    border-bottom: 1px solid var(--border-color);
+    cursor: pointer;
+    transition: background-color var(--transition-fast);
+}
+
+.item:last-child {
+    border-bottom: none;
+}
+
+.item:hover {
+    background-color: var(--bg-body);
+}
+
+.itemLeft {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.iconBox {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: var(--bg-body);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-primary);
+}
+
+.label {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.value {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    margin-right: var(--spacing-sm);
+}
+
+.logout {
+    width: 100%;
+    padding: var(--spacing-md);
+    background: #FEF2F2;
+    color: var(--danger-text);
+    border: 1px solid #FECACA;
+    border-radius: var(--radius-lg);
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: var(--spacing-xl);
+}
+
+.version {
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--text-tertiary);
+    margin-bottom: var(--spacing-xl);
+}
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: flex-start;
+    /* Ensure label aligns to start */
+}
+
+.inputLabel {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+    /* Add spacing between label and input */
+    width: 100%;
+    /* Ensure label takes full width */
+}
+
+.input {
+    width: 100%;
+    /* Ensure input takes full width */
+    padding: 0.75rem 1rem;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: background-color var(--transition-fast);
+    font-size: 1rem;
+    color: var(--text-primary);
+    text-align: left;
+}
+
+/* Modal Options */
+.optionsList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.optionItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-md);
+    background: transparent;
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: background-color var(--transition-fast);
+    font-size: 1rem;
+    color: var(--text-primary);
+    text-align: left;
+    width: 100%;
+}
+
+.optionItem:hover {
+    background-color: var(--bg-body);
+}
+
+.checkIcon {
+    color: var(--primary-blue);
+}

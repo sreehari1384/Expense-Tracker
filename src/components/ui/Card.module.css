@@ -1,0 +1,19 @@
+.card {
+    background-color: var(--bg-card);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    box-shadow: var(--shadow-card);
+    border: 1px solid rgba(0, 0, 0, 0.02);
+    transition: transform var(--transition-normal);
+}
+
+.hoverable:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+}
+
+.gradient {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, #0ea5e9 100%);
+    color: white;
+    border: none;
+}

@@ -1,0 +1,169 @@
+.header {
+    margin-bottom: var(--spacing-lg);
+}
+
+.title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.carousel {
+    display: flex;
+    gap: var(--spacing-md);
+    overflow-x: auto;
+    padding-bottom: var(--spacing-lg);
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    margin: 0 calc(var(--spacing-md) * -1);
+    /* Negative margin to span full width */
+    padding: 0 var(--spacing-md) var(--spacing-lg) var(--spacing-md);
+    /* Restore padding */
+}
+
+/* Hide scrollbar */
+.carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.cardContainer {
+    min-width: 100%;
+    scroll-snap-align: center;
+}
+
+.creditCard {
+    background: linear-gradient(135deg, #1E1E2F 0%, #2D2D49 100%);
+    color: white;
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xl);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 220px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.3);
+}
+
+.gold {
+    background: linear-gradient(135deg, #D4AF37 0%, #C5A028 100%);
+}
+
+.blue {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, #3B82F6 100%);
+}
+
+.cardTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.balanceLabel {
+    font-size: 0.875rem;
+    opacity: 0.8;
+}
+
+.balance {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.cardType {
+    font-size: 1.125rem;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.cardMiddle {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+    font-family: monospace;
+    font-size: 1.25rem;
+    letter-spacing: 2px;
+}
+
+.cardBottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.holder {
+    text-transform: uppercase;
+    font-size: 0.875rem;
+    letter-spacing: 1px;
+}
+
+.settings {
+    margin-top: var(--spacing-xl);
+}
+
+.settingItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-md) 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.settingLeft {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.settingIcon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--bg-body);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-primary);
+}
+
+.settingLabel {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.destructive {
+    color: var(--danger-text);
+}
+
+.destructive .settingIcon {
+    color: var(--danger-text);
+    background: var(--danger-bg);
+}
+
+.toggle {
+    width: 44px;
+    height: 24px;
+    background: var(--border-color);
+    border-radius: 12px;
+    position: relative;
+    cursor: pointer;
+    transition: background var(--transition-fast);
+}
+
+.toggleActive {
+    background: var(--primary-blue);
+}
+
+.toggleHandle {
+    width: 20px;
+    height: 20px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    transition: transform var(--transition-fast);
+}
+
+.toggleActive .toggleHandle {
+    transform: translateX(20px);
+}

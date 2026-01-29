@@ -1,0 +1,16 @@
+.container {
+    padding-top: var(--spacing-md);
+    padding-bottom: var(--spacing-2xl);
+}
+
+.chartsGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+}
+
+@media (min-width: 768px) {
+    .chartsGrid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
